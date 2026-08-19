@@ -1,0 +1,15 @@
+{
+	"name": "sujithazureproject-adf",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "2d32e129-1041-40c9-93c5-855690fdaf02",
+		"tenantId": "5cd676ff-336f-4d83-b00a-c7dfbff9e80b"
+	}
+}
